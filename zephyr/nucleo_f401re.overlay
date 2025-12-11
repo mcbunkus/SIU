@@ -1,0 +1,4 @@
+// enable i2c on PB3 and PB10 (with pinmux.c too)
+&i2c2 {
+    status = "okay";
+};
